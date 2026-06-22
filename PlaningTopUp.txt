@@ -1,0 +1,503 @@
+{
+  "project": {
+    "name": "GamingHouse",
+    "type": "Website TopUp Game",
+    "version": "1.0.0",
+    "description": "Platform top up game online dengan sistem pembayaran otomatis, dashboard admin, dashboard user, manajemen transaksi, dan integrasi payment gateway."
+  },
+
+  "technology": {
+    "backend": "PHP Native",
+    "frontend": "HTML5, CSS3, JavaScript, AJAX",
+    "database": "MySQL",
+    "server": "Apache (XAMPP/Laragon/cPanel)",
+    "payment_gateway": [
+      "Midtrans",
+      "Tripay",
+      "Xendit"
+    ],
+    "security": [
+      "Password Hashing",
+      "CSRF Protection",
+      "Session Management",
+      "Input Validation",
+      "SQL Injection Prevention"
+    ]
+  },
+
+  "ui_ux": {
+    "theme": "Modern Gaming Dark Neon",
+    "primary_color": "#6C3BFF",
+    "secondary_color": "#00D4FF",
+    "accent_color": "#FFB800",
+    "background": "#0F172A",
+    "card_background": "#1E293B",
+    "font": "Poppins",
+    "style": [
+      "Glassmorphism",
+      "Gradient Effects",
+      "Smooth Animation",
+      "Responsive Design",
+      "Gaming Interface"
+    ],
+
+    "homepage_sections": [
+      "Hero Banner",
+      "Popular Games",
+      "Promo Banner",
+      "Top Up Process",
+      "Payment Methods",
+      "Customer Reviews",
+      "FAQ",
+      "Footer"
+    ],
+
+    "animations": [
+      "Hover Glow Effect",
+      "Card Scale Effect",
+      "Loading Skeleton",
+      "Smooth Scroll",
+      "Animated Buttons"
+    ]
+  },
+
+  "roles": {
+    "admin": {
+      "permissions": [
+        "Manage Users",
+        "Manage Games",
+        "Manage Categories",
+        "Manage Transactions",
+        "Manage Payment Methods",
+        "Manage Promotions",
+        "View Reports",
+        "Manage Website Settings"
+      ]
+    },
+
+    "user": {
+      "permissions": [
+        "Register Account",
+        "Login",
+        "Top Up Game",
+        "View Transaction History",
+        "Update Profile",
+        "Track Transaction Status"
+      ]
+    }
+  },
+
+  "pages": {
+    "public": [
+      {
+        "page": "Home",
+        "features": [
+          "Banner Slider",
+          "Popular Games",
+          "Search Games",
+          "Promotions",
+          "Payment Methods",
+          "Testimonials"
+        ]
+      },
+      {
+        "page": "Game Detail",
+        "features": [
+          "Nominal Top Up",
+          "Input User ID",
+          "Payment Selection",
+          "Checkout"
+        ]
+      },
+      {
+        "page": "Check Transaction",
+        "features": [
+          "Search Invoice",
+          "Transaction Status"
+        ]
+      }
+    ],
+
+    "authentication": [
+      {
+        "page": "Login",
+        "features": [
+          "Email Login",
+          "Password Login",
+          "Remember Me",
+          "Forgot Password"
+        ]
+      },
+      {
+        "page": "Register",
+        "features": [
+          "Full Name",
+          "Email",
+          "Password",
+          "Phone Number"
+        ]
+      }
+    ],
+
+    "user_dashboard": [
+      {
+        "page": "Dashboard",
+        "features": [
+          "Recent Transactions",
+          "Popular Games",
+          "Promotions"
+        ]
+      },
+      {
+        "page": "Profile",
+        "features": [
+          "Edit Profile",
+          "Change Password"
+        ]
+      },
+      {
+        "page": "Transaction History",
+        "features": [
+          "Filter Status",
+          "Invoice Detail"
+        ]
+      }
+    ],
+
+    "admin_dashboard": [
+      {
+        "page": "Dashboard",
+        "features": [
+          "Revenue Statistics",
+          "Transactions Summary",
+          "Users Summary",
+          "Top Selling Games"
+        ]
+      },
+      {
+        "page": "Manage Games",
+        "features": [
+          "Add Game",
+          "Edit Game",
+          "Delete Game"
+        ]
+      },
+      {
+        "page": "Manage Categories",
+        "features": [
+          "CRUD Category"
+        ]
+      },
+      {
+        "page": "Manage Products",
+        "features": [
+          "Nominal Diamond",
+          "Price Management"
+        ]
+      },
+      {
+        "page": "Manage Transactions",
+        "features": [
+          "View Orders",
+          "Verify Payments",
+          "Update Status"
+        ]
+      },
+      {
+        "page": "Manage Users",
+        "features": [
+          "View Users",
+          "Block User",
+          "Delete User"
+        ]
+      },
+      {
+        "page": "Manage Promotions",
+        "features": [
+          "Discount Voucher",
+          "Promo Banner"
+        ]
+      },
+      {
+        "page": "Reports",
+        "features": [
+          "Daily Report",
+          "Monthly Report",
+          "Export PDF",
+          "Export Excel"
+        ]
+      },
+      {
+        "page": "Settings",
+        "features": [
+          "Website Configuration",
+          "Payment Gateway Configuration"
+        ]
+      }
+    ]
+  },
+
+  "games": [
+    "Mobile Legends",
+    "Free Fire",
+    "PUBG Mobile",
+    "Honor of Kings",
+    "Call of Duty Mobile",
+    "Valorant",
+    "Genshin Impact",
+    "Honkai Star Rail"
+  ],
+
+  "payment_gateway": {
+    "provider": "Midtrans",
+    "payment_methods": [
+      "QRIS",
+      "BCA Virtual Account",
+      "BNI Virtual Account",
+      "BRI Virtual Account",
+      "Mandiri Virtual Account",
+      "GoPay",
+      "OVO",
+      "ShopeePay",
+      "Dana"
+    ],
+
+    "flow": [
+      "User memilih game",
+      "User memilih nominal topup",
+      "User memasukkan User ID Game",
+      "User memilih metode pembayaran",
+      "Sistem membuat invoice",
+      "Payment Gateway membuat payment URL",
+      "User melakukan pembayaran",
+      "Webhook menerima notifikasi pembayaran",
+      "Status transaksi diperbarui otomatis",
+      "Topup diproses",
+      "Transaksi selesai"
+    ]
+  },
+
+  "database": {
+    "tables": [
+      {
+        "table": "users",
+        "columns": [
+          "id",
+          "fullname",
+          "email",
+          "phone",
+          "password",
+          "role",
+          "status",
+          "created_at"
+        ]
+      },
+      {
+        "table": "games",
+        "columns": [
+          "id",
+          "name",
+          "slug",
+          "image",
+          "description",
+          "status"
+        ]
+      },
+      {
+        "table": "categories",
+        "columns": [
+          "id",
+          "name"
+        ]
+      },
+      {
+        "table": "products",
+        "columns": [
+          "id",
+          "game_id",
+          "name",
+          "diamond_amount",
+          "price",
+          "status"
+        ]
+      },
+      {
+        "table": "transactions",
+        "columns": [
+          "id",
+          "invoice_number",
+          "user_id",
+          "game_id",
+          "product_id",
+          "game_user_id",
+          "server_id",
+          "payment_method",
+          "amount",
+          "status",
+          "created_at"
+        ]
+      },
+      {
+        "table": "payments",
+        "columns": [
+          "id",
+          "transaction_id",
+          "gateway_reference",
+          "payment_method",
+          "paid_amount",
+          "payment_status",
+          "paid_at"
+        ]
+      },
+      {
+        "table": "promotions",
+        "columns": [
+          "id",
+          "title",
+          "discount",
+          "start_date",
+          "end_date"
+        ]
+      },
+      {
+        "table": "banners",
+        "columns": [
+          "id",
+          "title",
+          "image"
+        ]
+      },
+      {
+        "table": "settings",
+        "columns": [
+          "id",
+          "site_name",
+          "logo",
+          "favicon",
+          "payment_gateway_key"
+        ]
+      }
+    ]
+  },
+
+  "folder_structure": {
+    "GamingHouse": {
+      "admin": [
+        "dashboard.php",
+        "games.php",
+        "products.php",
+        "transactions.php",
+        "users.php",
+        "reports.php"
+      ],
+      "user": [
+        "dashboard.php",
+        "profile.php",
+        "history.php"
+      ],
+      "auth": [
+        "login.php",
+        "register.php",
+        "logout.php"
+      ],
+      "payment": [
+        "midtrans.php",
+        "callback.php",
+        "success.php"
+      ],
+      "assets": {
+        "css": [
+          "style.css",
+          "admin.css"
+        ],
+        "js": [
+          "main.js",
+          "admin.js"
+        ],
+        "images": []
+      },
+      "config": [
+        "database.php",
+        "config.php"
+      ],
+      "includes": [
+        "header.php",
+        "footer.php",
+        "navbar.php",
+        "sidebar.php"
+      ]
+    }
+  },
+
+  "dashboard_widgets": {
+    "admin": [
+      "Total Revenue",
+      "Total Transactions",
+      "Total Users",
+      "Pending Orders",
+      "Completed Orders",
+      "Sales Chart"
+    ],
+
+    "user": [
+      "Latest Orders",
+      "Favorite Games",
+      "Active Promotions"
+    ]
+  },
+
+  "future_upgrade": [
+    "WhatsApp Notification",
+    "Telegram Notification",
+    "Auto Top Up API",
+    "Referral System",
+    "Affiliate Program",
+    "Reward Points",
+    "Dark/Light Mode",
+    "PWA Mobile App",
+    "Multi Language"
+  ],
+
+  "development_phases": [
+    {
+      "phase": 1,
+      "name": "Planning & Database Design"
+    },
+    {
+      "phase": 2,
+      "name": "Authentication System"
+    },
+    {
+      "phase": 3,
+      "name": "Admin Dashboard"
+    },
+    {
+      "phase": 4,
+      "name": "User Dashboard"
+    },
+    {
+      "phase": 5,
+      "name": "Game & Product Management"
+    },
+    {
+      "phase": 6,
+      "name": "Payment Gateway Integration"
+    },
+    {
+      "phase": 7,
+      "name": "Transaction Automation"
+    },
+    {
+      "phase": 8,
+      "name": "UI/UX Enhancement"
+    },
+    {
+      "phase": 9,
+      "name": "Testing & Security Audit"
+    },
+    {
+      "phase": 10,
+      "name": "Deployment & Production"
+    }
+  ]
+}
